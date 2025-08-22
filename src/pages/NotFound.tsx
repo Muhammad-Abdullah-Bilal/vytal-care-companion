@@ -23,7 +23,7 @@ const NotFound = () => {
           The page you're looking for doesn't exist or has been moved.
         </p>
         <Link to="/">
-          <Button className="medical-gradient text-white">
+          <Button variant="medical" size="lg">
             <Home className="mr-2 h-4 w-4" />
             Return to Dashboard
           </Button>

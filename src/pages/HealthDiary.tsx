@@ -239,7 +239,7 @@ export default function HealthDiary() {
                   />
                 </div>
 
-                <Button type="submit" className="w-full medical-gradient text-white">
+                <Button type="submit" variant="medical" size="lg" className="w-full">
                   <Calendar className="mr-2 h-4 w-4" />
                   Save Entry
                 </Button>

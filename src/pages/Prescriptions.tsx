@@ -213,7 +213,9 @@ export default function Prescriptions() {
               <Button 
                 onClick={handleProcessPrescription}
                 disabled={!uploadedFile || isProcessing}
-                className="w-full medical-gradient text-white"
+                variant="medical"
+                size="lg"
+                className="w-full"
               >
                 {isProcessing ? (
                   <>

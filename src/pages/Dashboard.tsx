@@ -47,7 +47,7 @@ export default function Dashboard() {
           <p className="text-muted-foreground">Welcome back! Here's your health overview for today.</p>
         </div>
         <Link to="/diary">
-          <Button className="medical-gradient text-white">
+          <Button variant="medical" size="lg">
             <Calendar className="mr-2 h-4 w-4" />
             Log Today's Entry
           </Button>
