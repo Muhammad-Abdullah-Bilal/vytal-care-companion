@@ -8,6 +8,8 @@ import Dashboard from "./pages/Dashboard";
 import HealthDiary from "./pages/HealthDiary";
 import Summaries from "./pages/Summaries";
 import Prescriptions from "./pages/Prescriptions";
+import Login from "./pages/Login";
+import Signup from "./pages/Signup";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -25,6 +27,8 @@ const App = () => (
             <Route path="summaries" element={<Summaries />} />
             <Route path="prescriptions" element={<Prescriptions />} />
           </Route>
+          <Route path="/login" element={<Login />} />
+          <Route path="/signup" element={<Signup />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>

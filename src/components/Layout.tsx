@@ -39,28 +39,44 @@ export default function Layout() {
             </div>
 
             {/* Desktop Navigation */}
-            <nav className="hidden md:block">
-              <div className="ml-10 flex items-baseline space-x-4">
-                {navigation.map((item) => {
-                  const isActive = location.pathname === item.href;
-                  return (
-                    <Link
-                      key={item.name}
-                      to={item.href}
-                      className={cn(
-                        isActive
-                          ? 'bg-primary text-primary-foreground'
-                          : 'text-muted-foreground hover:bg-muted hover:text-foreground',
-                        'px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200 flex items-center gap-2'
-                      )}
-                    >
-                      <item.icon className="h-4 w-4" />
-                      {item.name}
-                    </Link>
-                  );
-                })}
+            <div className="flex items-center space-x-8">
+              <nav className="hidden md:block">
+                <div className="flex items-baseline space-x-4">
+                  {navigation.map((item) => {
+                    const isActive = location.pathname === item.href;
+                    return (
+                      <Link
+                        key={item.name}
+                        to={item.href}
+                        className={cn(
+                          isActive
+                            ? 'bg-primary text-primary-foreground'
+                            : 'text-muted-foreground hover:bg-muted hover:text-foreground',
+                          'px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200 flex items-center gap-2'
+                        )}
+                      >
+                        <item.icon className="h-4 w-4" />
+                        {item.name}
+                      </Link>
+                    );
+                  })}
+                </div>
+              </nav>
+              
+              {/* Auth Buttons */}
+              <div className="hidden md:flex items-center space-x-3">
+                <Link to="/login">
+                  <Button variant="outline" size="sm">
+                    Sign In
+                  </Button>
+                </Link>
+                <Link to="/signup">
+                  <Button variant="medical" size="sm">
+                    Sign Up
+                  </Button>
+                </Link>
               </div>
-            </nav>
+            </div>
 
             {/* Mobile menu button */}
             <div className="md:hidden">
