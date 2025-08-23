@@ -1,4 +1,4 @@
-# Welcome to project
+# Welcome to the project
 
 ## How can I edit this code?
 
